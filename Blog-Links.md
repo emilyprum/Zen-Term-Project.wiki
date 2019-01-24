@@ -1,9 +1,9 @@
-Emily Blog Link: https://eprumzenvr.weebly.com/
+Emily's Blog Link: https://eprumzenvr.weebly.com/
 
-Hanzla Blog Link:
+Hanzla's Blog Link:
 
-Elsie Blog Link:
+Elsie's Blog Link: https://zenvr.weebly.com/
 
 
-Ann Blog Link:
+Ann's Blog Link:
 https://annamin6.wixsite.com/website?fbclid=IwAR0ru_LpMaIcezYDNC3cE3X72hth3XP84gm2t5BHe74nGk1grSp-2XRrxik
