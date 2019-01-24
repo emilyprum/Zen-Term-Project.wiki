@@ -1,4 +1,4 @@
-Emily Blog Link:
+Emily Blog Link: https://emilyprumzenproject.home.blog/
 
 Hanzla Blog Link:
 
