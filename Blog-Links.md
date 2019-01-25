@@ -1,6 +1,6 @@
 Emily's Blog Link: https://eprumzenvr.weebly.com/
 
-Hanzla's Blog Link:
+Hanzla's Blog Link: https://zen-immersive-vr.weebly.com 
 
 Elsie's Blog Link: https://zenvr.weebly.com/
 
